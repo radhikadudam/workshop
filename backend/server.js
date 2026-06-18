@@ -10,7 +10,7 @@ const app = express();
 app.use(cors({
   origin: [
     'http://localhost:3000',
-    'https://your-vercel-app.vercel.app', // update after deploy
+    'https://workshop-rose-eight.vercel.app/', // update after deploy
   ],
 }));
 app.use(express.json());
