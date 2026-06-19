@@ -38,7 +38,7 @@ const RegistrationForm = () => {
     setApiError('');
 
     try {
-      const res = await fetch('http://localhost:5000/api/enquiry', {
+      const res = await fetch('https://workshop-zetj.onrender.com/api/enquiry', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(form),
